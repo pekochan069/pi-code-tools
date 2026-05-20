@@ -1,0 +1,12 @@
+{
+  "name": "pi-code-tools",
+  "version": "0.1.0",
+  "type": "module",
+  "pi": {
+    "extensions": ["./src/pi-code-tools.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
